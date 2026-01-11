@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+    <h2>University Student Registration</h2>
+    <form action="/register" method="POST" enctype="multipart/form-data">
+        <label>Full Name:</label><br>
+        <input type="text" name="full_name" required><br><br>
+
+        <label>date of birth:</label><br>
+        <input type="date" name="date_of_birth" required><br><br>
+
+        <label>place of birth:</label><br>
+        <input type="text" name="place_of_birth" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" required><br><br>
+
+        <label>Sex:</label><br>
+        <input type="text" name="sex" required><br><br>
+
+        <label>Nationality:</label><br>
+        <input type="text" name="nationality" required><br><br>
+
+        <label>Address:</label><br>
+        <input type="text" name="address" required><br><br>
+
+        <label>Email Address:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone number:</label><br>
+        <input type="number" name="phone" required><br><br>
+
+        <label>Parents Name:</label><br>
+        <input type="text" name="parents_name" required><br><br>
+
+        <label>Parents phone number:</label><br>
+        <input type="number" name="parents_phone" required><br><br>
+
+        <label>Program:</label><br>
+        <input type="text" name="program" required><br><br>
+
+        <!-- INCLUDE PHOTO UPLOAD LATER -->
+        <label>GCE OL slip or certificate:</label><br>
+        <input type="file" name="GCE_OL_slip_or_certificate" accept="image/*" required><br><br>
+
+        <label>GCE AL slip or certificate:</label><br>
+        <input type="file" name="GCE_AL_slip_or_certificate" accept="image/*" required><br><br>
+
+
+
+        <label>Other certificate for post graduate :</label><br>
+        <input type="file" name="other_certificate_for_post_graduate" accept="image/*"><br><br>
+
+        <label>Entering Level:</label><br>
+        <input type="text" name="entering_level" required><br>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
